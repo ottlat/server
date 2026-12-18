@@ -1,0 +1,20 @@
+#EXTM3U x-tvg-url="https://ottlat.github.io/epg-gatotv/epg.xml" url-tvg="https://ottlat.github.io/epg-gatotv/epg.xml"
+
+#EXTINF:-1 tvg-id="canal.star.channel.centro" tvg-logo="https://i.ibb.co/xq6mnpLF/STAR-CHANNEL.png" group-title="Películas y Series",STAR CHANNEL HD
+http://181.176.155.7:8090/play/a1ka/index.m3u8
+#EXTINF:-1 tvg-id="canal.tcm.panregional" tvg-logo="https://i.ibb.co/RGYLVKpN/TCM.png" group-title="Películas y Series",TCM
+http://190.61.43.120:45000/play/a04a/index.m3u8
+#EXTINF:-1 tvg-id="canal.space.panregional" tvg-logo="https://i.ibb.co/HfWXtZwh/SPACE.png" group-title="Películas y Series",SPACE HD
+http://179.51.160.246:8888/play/a023/index.m3u8
+#EXTINF:-1 tvg-id="canal.tnt.pac.fico" tvg-logo="https://i.ibb.co/whnJrMS4/TNT.png" group-title="Películas y Series",TNT HD
+http://200.60.97.100:28888/play/a0ie/index.m3u8
+#EXTINF:-1 tvg-id="canal.tnt.series" tvg-logo="https://i.ibb.co/Qj702Jbq/TNT-SERIES.png" group-title="Películas y Series",TNT Series HD
+http://181.176.155.7:8090/play/a1tz/index.m3u8
+#EXTINF:-1 tvg-id="canal.universal.tv.panregional" tvg-logo="https://i.ibb.co/KjkdR0RJ/UNIVERSAL-TV.png" group-title="Películas y Series",Universal
+http://181.176.155.7:8090/play/a1co/index.m3u8
+#EXTINF:-1 tvg-id="canal.studio.universal.panregional" tvg-logo="https://i.ibb.co/996pX4LK/STUDIO-UNIVERSAL.png" group-title="Películas y Series",Studio Universal HD
+http://201.77.61.211/Panel_Studio-Universal-HD/index.m3u8
+#EXTINF:-1 tvg-id="canal.usa.network.latinoam.rica" tvg-logo="https://i.ibb.co/bM3HxkRn/USA.png" group-title="Películas y Series",USA HD
+http://181.78.12.119:16123/play/a0df/index.m3u8
+#EXTINF:-1 tvg-id="canal.warner.tv.panregional" tvg-logo="https://i.ibb.co/JwJmFLVL/WARNER-TV.png" group-title="Películas y Series",Warner Channel HD
+http://177.53.153.21:8000/play/a14a/index.m3u8
