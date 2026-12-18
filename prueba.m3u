@@ -1,5 +1,8 @@
-#EXTM3U x-tvg-url="https://ottlat.github.io/epg-gatotv/epg.xml" url-tvg="https://ottlat.github.io/epg-gatotv/epg.xml"
-
+#EXTM3U x-tvg-url="https://ottlat.github.io/epg-pe/epg.xml" url-tvg="https://ottlat.github.io/epg-pe/epg.xml"
+#EXTINF:-1 tvg-id="movistar.l1" tvg-logo="https://i.ibb.co/7d027zDJ/L1.png" group-title="Deportes",LIGA 1
+http://179.1.146.22:8000/play/a0fv/index.m3u8
+#EXTINF:-1 tvg-id="movistar.l1max" tvg-logo="https://i.ibb.co/4RxB4Zhq/L1MAX.png" group-title="Deportes",LIGA 1 MAX HD
+http://179.1.146.22:8000/play/a0sd/index.m3u8
 #EXTINF:-1 tvg-id="canal.star.channel.centro" tvg-logo="https://i.ibb.co/xq6mnpLF/STAR-CHANNEL.png" group-title="Películas y Series",STAR CHANNEL HD
 http://181.176.155.7:8090/play/a1ka/index.m3u8
 #EXTINF:-1 tvg-id="canal.tcm.panregional" tvg-logo="https://i.ibb.co/RGYLVKpN/TCM.png" group-title="Películas y Series",TCM
